@@ -10,7 +10,7 @@
     "typegen": "npx sanity@latest schema extract && npx sanity@latest typegen generate"
   },
   "dependencies": {
-    "@clerk/nextjs": "^6.10.0",
+    "@clerk/nextjs": "^6.37.3",
     "@radix-ui/react-dialog": "^1.1.5",
     "@radix-ui/react-popover": "^1.1.5",
     "@radix-ui/react-slot": "^1.1.1",
@@ -24,8 +24,8 @@
     "cmdk": "^1.0.4",
     "framer-motion": "^12.0.5",
     "lucide-react": "^0.473.0",
-    "next": "15.1.6",
-    "next-sanity": "^9.8.39",
+    "next": "^15.5.12",
+    "next-sanity": "^9.12.3",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-is": "^19.0.0",
